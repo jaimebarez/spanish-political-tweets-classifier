@@ -1,0 +1,10 @@
+tensorflow
+tf-keras
+tensorflow-hub
+scikit-learn
+numpy
+pandas
+matplotlib
+spacy
+tqdm
+pyarrow
